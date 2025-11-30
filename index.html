@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Save and Load User Notes</title>
+    <style>
+        /* Simple styling for better readability */
+        body { font-family: sans-serif; margin: 20px; background-color: #f4f4f9; }
+        h1 { color: #333; }
+        textarea { width: 100%; height: 200px; padding: 10px; box-sizing: border-box; border: 1px solid #ccc; margin-bottom: 10px; }
+        .controls button { padding: 10px 15px; margin-right: 10px; border: none; border-radius: 5px; cursor: pointer; font-weight: bold; }
+        #saveBtn { background-color: #4CAF50; color: white; }
+        #loadBtn { background-color: #2196F3; color: white; }
+        #clearBtn { background-color: #f44336; color: white; }
+        .message { margin-top: 10px; padding: 10px; border-radius: 4px; }
+    </style>
+</head>
+<body>
+    <h1>Persistent User Notes</h1>
+
+    <textarea id="noteTextarea" placeholder="Write your notes here..."></textarea>
+    
+    <div class="controls">
+        <button id="saveBtn">Save Notes</button>
+        <button id="loadBtn">Load Notes</button>
+        <button id="clearBtn">Clear Notes</button>
+    </div>
+
+    <p id="messageArea" class="message"></p>
+
+    <script src="script.js"></script>
+</body>
+</html>
